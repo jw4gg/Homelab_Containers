@@ -1,6 +1,6 @@
 # Service Inventory
 
-_Auto-generated 2026-12-08 02:41 UTC — do not edit manually._
+_Auto-generated 2026-12-08 02:42 UTC — do not edit manually._
 
 **17 services** across **12 stacks**
 
@@ -36,7 +36,7 @@ _Auto-generated 2026-12-08 02:41 UTC — do not edit manually._
 
 | Service | Container | Image | Ports | Restart |
 |---------|-----------|-------|-------|---------|
-| `homeassistant` | `homeassistant` | `lscr.io/linuxserver/homeassistant:2026.12.0` | `8123:8123` | `unless-stopped` |
+| `homeassistant` | `homeassistant` | `lscr.io/linuxserver/homeassistant:2026.12.1` | `8123:8123` | `unless-stopped` |
 
 ## jackett
 
