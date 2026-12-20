@@ -1,6 +1,6 @@
 # Service Inventory
 
-_Auto-generated 2026-12-16 04:01 UTC — do not edit manually._
+_Auto-generated 2026-12-20 22:41 UTC — do not edit manually._
 
 **17 services** across **12 stacks**
 
@@ -42,7 +42,7 @@ _Auto-generated 2026-12-16 04:01 UTC — do not edit manually._
 
 | Service | Container | Image | Ports | Restart |
 |---------|-----------|-------|-------|---------|
-| `jacket` | `jackett` | `linuxserver/jackett:0.25.176` | `9117:9117` | `unless-stopped` |
+| `jacket` | `jackett` | `linuxserver/jackett:0.25.225` | `9117:9117` | `unless-stopped` |
 
 ## jellyfin
 
@@ -60,7 +60,7 @@ _Auto-generated 2026-12-16 04:01 UTC — do not edit manually._
 
 | Service | Container | Image | Ports | Restart |
 |---------|-----------|-------|-------|---------|
-| `openwebui` | `open-webui` | `ghcr.io/open-webui/open-webui:v0.14.0` | `3030:8080` | `unless-stopped` |
+| `openwebui` | `open-webui` | `ghcr.io/open-webui/open-webui:v0.14.3` | `3030:8080` | `unless-stopped` |
 
 ## overseerr
 
