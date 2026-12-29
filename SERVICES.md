@@ -1,6 +1,6 @@
 # Service Inventory
 
-_Auto-generated 2026-12-28 05:09 UTC — do not edit manually._
+_Auto-generated 2026-12-29 01:58 UTC — do not edit manually._
 
 **17 services** across **12 stacks**
 
@@ -42,7 +42,7 @@ _Auto-generated 2026-12-28 05:09 UTC — do not edit manually._
 
 | Service | Container | Image | Ports | Restart |
 |---------|-----------|-------|-------|---------|
-| `jacket` | `jackett` | `linuxserver/jackett:0.25.295` | `9117:9117` | `unless-stopped` |
+| `jacket` | `jackett` | `linuxserver/jackett:0.25.307` | `9117:9117` | `unless-stopped` |
 
 ## jellyfin
 
